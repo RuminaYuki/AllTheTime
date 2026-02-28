@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 79be6b972efa00c4f99a4584490f79b3, type: 3}
+  m_Name: SlimeState
+  m_EditorClassIdentifier: 
+  moveSpeed: 3
+  activeChaseRange: 7
+  chaseRange: 8
+  randomPathRange: 2
+  attackRange: 2
+  attackCooldown: 0.5
+  attackDuration: 2
+  attackforce: 10
+  idlecooldown: 2.5
+  idleRangeFormHome: 5
+  coolDownActiveSurvey: 8
+  surveyRange: 8
+  surveyCooldown: 2.5
